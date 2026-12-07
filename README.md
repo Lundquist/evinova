@@ -1,3 +1,12 @@
+### Notes during development
+When working on this I only had access to an old computer (MacBook pro 2015) so I couldn't use the latest version of react-native (I used version 0.73). This meant I actually had to use AI during the development but it was mainly to find the compatible versions of the various packages used (redux, navigation etc...). This also ate up quite a bit of time, but the things I *would* do if I had more time are probably the following.
+- Improve Details page with more information about the book, possibly a cover image.
+- Add support for i18n (especially pluralization, even though it's only the "authors" that can be plural for now)
+- In a "real" project I would probably build custom (atom) components (like Button, Text etc.) that mimics the UX guidelines (branding, accessibility) for the project (provided we're not going for native look & feel)
+- Better loading/error feedback to the user
+
+
+
 This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
 
 # Getting Started
@@ -77,3 +86,5 @@ To learn more about React Native, take a look at the following resources:
 - [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
 - [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
 - [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+
+
