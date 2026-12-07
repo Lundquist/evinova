@@ -5,7 +5,7 @@ When working on this I only had access to an old computer (MacBook pro 2015) so 
 - In a "real" project I would probably build custom (atom) components (like Button, Text etc.) that mimics the UX guidelines (branding, accessibility) for the project (provided we're not going for native look & feel)
 - Better loading/error feedback to the user
 
-
+When it comes to how I would have done it with (real) AI-coding, I am used to working in the Kiro IDE from my current assignment, so I would have used the spec-mode where you list the requirements, iterate over them together with the AI, let it generate a design document (basically a "map" of how the different parts of the application interacts) and then set it to step-by-step implement it. It also depends on what agents we have access to, for instance we use a code reviewer agent which has sub-agents that check for security/logic issues and together with out steering docs it makes sure we don't break any (project) code-conventions. 
 
 This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
 
